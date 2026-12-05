@@ -1,0 +1,6 @@
+{
+  "name": "Puffins Play School",
+  "description": "Puffins Play School in Kotla Vihar, New Delhi — a warm, joyful, play-based preschool and early childhood learning environment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
